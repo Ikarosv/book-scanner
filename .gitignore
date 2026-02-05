@@ -1,0 +1,7 @@
+.venv
+input/**.[jp][pn]g
+output/**.[jp][pn]g
+imgs_certas/
+.env
+**/___pycache___/
+*.pyc
